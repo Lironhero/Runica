@@ -1,0 +1,13 @@
+published=1.1.19-202612301810
+force=0
+[1.1.19-202612301810]
+url=https://github.com/Lironhero/Runica/releases/download/v1.1.19-202612301810/Runica.exe
+sha256=d345d01b9bc3b9d56a9dfebc6ca25ec487eedc1ab64098e9cdb1d4b9c43e3bf6
+size=489924180
+note=- Runica now opens with a small window: the installed version and what changed in it, Play, Update when a newer
+note=  version is published, and going back to the version before. Your saves are copied before changing versions.
+note=- Updates come from the project's page on GitHub, which holds only the game and these notes, never the source.
+note=- New program, Gerenciador Runica: builds and kept versions, project backups, GitHub sign-in and page, choosing
+note=  which build is published, going back, and required updates. Nothing is sent to GitHub unless you ask.
+note=- Notice boards face the open side, with their backs to walls where there is one.
+note=- Settings: the Areas button can be clicked again.
