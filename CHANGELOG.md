@@ -1,5 +1,13 @@
 # Runica changelog
 
+## 1.1.20 (30/12/2026 19:05)
+
+- Settings: the Areas page now opens inside the Settings window, like the other pages, and scrolls.
+- Adventurers train Agility: laps on the Gnome Stronghold course and on the Draynor, Al Kharid, Varrock, Canifis,
+  Falador, Seers', Pollnivneach, Rellekka and Ardougne rooftops (tried on a test server, not yet in game).
+- The area influence button by the minimap highlights in dim white, like the orbs around it.
+- Pointing at it (or at any Areas window) no longer leaves the text of the button underneath on screen.
+
 ## 1.1.19 (30/12/2026 18:10)
 
 - Runica now opens with a small window: the installed version and what changed in it, Play, Update when a newer
