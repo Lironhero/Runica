@@ -1,5 +1,34 @@
-published=1.1.20-202612301905
+published=1.1.23-202701012046
 force=0
+[1.1.23-202701012046]
+url=https://github.com/Lironhero/Runica/releases/download/v1.1.23-202701012046/Runica.exe
+sha256=749f1e65e2f7af712e1d188dff457aafe7d5f3fdce8f3b8b26c19177c56452ec
+size=490005201
+note=Fixes and previews for construction mode.
+note=
+note=- Fixed: floors, floor switching, wall modes, show roof and walls had no effect on screen (the game draws with
+note=  WebGPU and construction mode was only connected to the other renderer).
+note=- Fixed: dragging to build walls or floors did nothing; the wall projection and cost show while dragging again.
+note=- Fixed: why a build cannot be confirmed (missing materials, a room without a door) now shows at the top of the screen.
+note=- With a tool and nothing chosen there is no square: whatever is under the mouse glows.
+note=- Moving and placing show a see-through preview; hold the left button and drag to turn the item before letting go.
+note=- Floors show a see-through preview; laid floor removes the dirt and other details on the tile.
+note=- All the game's floors, terrains and window walls are in the catalog.
+note=- "Hide near walls" and "Hide all walls" also hide the floors above and the roof.
+note=- The side panels and inventory work while building (actions that change the world are held until you leave).
+note=- Properties have their own fourth tab in the quest panel, beside the three original ones, and the list uses the
+note=  whole panel.
+note=- Stairs going down open the floor under them; removing them brings it back.
+note=- Fixed: being moved out of a closed room upstairs could leave you in the air outside the building.
+note=- Ladders join floors in pairs: one going up needs a floor above and brings the one going down; a ladder in the
+note=  middle of three floors goes both ways.
+note=- A roof is not a floor to climb to, and a ladder going both ways shows the one up and the one down together.
+note=- The arrows tilt the camera while building, also after clicking the build panel.
+note=- A construction screen the server no longer knows about closes instead of ignoring its buttons.
+note=- A door or window is aimed at an existing wall, takes its place and faces the same way.
+note=- Ctrl and drag takes laid floor up again; Z and X turn the item being placed; the arrows tilt and turn the camera.
+note=- The fourth quest tab looks and marks itself like the other three.
+note=- Changes show sooner: a preview stays until the game has redrawn, and only what changed is rebuilt.
 [1.1.20-202612301905]
 url=https://github.com/Lironhero/Runica/releases/download/v1.1.20-202612301905/Runica.exe
 sha256=d0e54273bcd28be99d5cda25e34e494708314a65fa27eb92506babffb8e6d4af
